@@ -20,3 +20,10 @@ To build projects and collaborate with developers.
 This section was created on a separate Git branch.
 
 I am learning how to collaborate using GitHub.
+
+## What I'm Learning
+
+- Git branches
+- Pull requests
+- Code reviews
+- Team collaboration
