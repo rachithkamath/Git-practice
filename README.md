@@ -14,3 +14,9 @@ I am a first-year Computer Science Engineering student.
 ## My Goal
 
 To build projects and collaborate with developers.
+
+## My First Feature
+
+This section was created on a separate Git branch.
+
+I am learning how to collaborate using GitHub.
