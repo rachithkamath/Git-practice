@@ -20,3 +20,5 @@ To build projects and collaborate with developers.
 This section was created on a separate Git branch.
 
 I am learning how to collaborate using GitHub.
+## Git Learning Project
+This repository is used to practise Git and GitHub workflows.
